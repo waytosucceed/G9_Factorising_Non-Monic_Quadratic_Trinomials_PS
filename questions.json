@@ -1,0 +1,192 @@
+{
+  "heading": "G9_Factorising Non-monic Quadratic Trinomials",
+  "topics": [
+    {
+      "heading": "Factorising Non-monic Quadratic Trinomials",
+      "questions": [
+  
+
+  {
+    "questionNo": 1,
+    "question": ["State the two numbers that satisfy the following criteria: Multiply to give -42 and add to give 1.<br>The two numbers are ______ and ______."],
+    "input": ["", ""],
+    "unorderedIndices": [0, 1],
+    "answer": ["7", "-6"]
+  },
+  {
+    "questionNo": 2,
+    "question": ["Which two numbers satisfy the criteria: Multiply to give 48 and add to give -14?<br>"],
+    "options": ["-12 and -4", "6 and 8", "-6 and -8", "-24 and -2"],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["State the missing term for this factorisation process using the grouping method.<br>4y² + 11y + 6<br>= 4y² + 8y + ______y + 6<br>= 4y(y + 2) + 3(y + 2)<br>= (y + 2)(4y + 3)"],
+    "input": [""],
+    "answer": ["3"]
+  },
+  {
+    "questionNo": 4,
+    "question": ["Complete the missing binomial factor in the grouping stage of factorising<br>3m² - 10m - 8.<br>3m² - 10m - 8<br>= 3m² - 12m + 2m - 8<br>= 3m(_______) + 2(_______)<br>"],
+    "options": ["(m - 8)", "(m + 4)", "(m - 4)", "(3m - 2)"],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": ["Factorise the quadratic trinomial<br>3n² + 14n + 15 completely.<br>"],
+    "options": ["(3n + 3)(n + 5)", "(3n + 5)(n + 3)", "(3n + 15)(n + 1)", "(n + 3)(3n + 1)"],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": ["Factorise the expression<br>2k² - 11k + 15.<br>"],
+    "options": ["(2k - 3)(k - 5)", "(2k - 5)(k - 3)", "(2k + 5)(k - 3)", "(k - 15)(2k - 1)"],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["Factorise the quadratic expression<br>9w² + 6w - 8.<br>(3w + ______)(3w - ______)"],
+    "input": ["", ""],
+    "answer": ["4", "2"]
+  },
+  {
+    "questionNo": 8,
+    "question": ["Factorise the expression<br>4v² - 4v - 35.<br>"],
+    "options": ["(2v - 7)(2v + 5)", "(2v - 5)(2v + 7)", "(4v - 7)(v + 5)", "(2v + 7)(2v - 5)"],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": ["Factorise the quadratic expression with a negative leading coefficient:<br>-2y² + 11y - 12.<br>"],
+    "options": ["(2y - 3)(y + 4)", "-(2y - 3)(y - 4)", "(2y + 3)(y - 4)", "-(2y + 3)(y + 4)"],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": ["Factorise the following expression completely:<br>-3z² - 14z + 5.<br>-(3z - ______)(z + ______)"],
+    "input": ["", ""],
+    "answer": ["1", "5"]
+  },
+  {
+    "questionNo": 11,
+    "question": ["When using the box method to factorise 4m² + 11m - 3, the top-left box contains 4m² and the bottom-right box contains -3. What two terms must be placed in the remaining two boxes?<br>"],
+    "options": ["6m and 5m", "12m and -1m", "-12m and 1m", "4m and 3m"],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": ["If a non-monic quadratic trinomial ends with a negative constant term 'c', what must be true about the operations inside its binomial factors?<br>"],
+    "options": ["Both factors will use addition.", "Both factors will use subtraction.", "One factor will use addition and one will use subtraction.", "It strictly depends on the first term 'a'."],
+    "answer": 2
+  },
+{
+  "questionNo": 13,
+  "question": [
+    "Using Method 2 (the algebraic fraction method) to factorise 5y² + 14y - 3, the expression is initially set up as a fraction. Fill in the missing denominator.<br>",
+    
+    { "fraction": { "whole": "", "numerator": "[(5y + 15)(5y - 1)] ", "denominator": "______" } }
+  ],
+  "input": [""],
+  "answer": ["5"]
+},
+{
+  "questionNo": 14,
+  "question": [
+    "After setting up the fraction ",
+    { "fraction": { "whole": "", "numerator": "(7k - 3)(7k + 14)", "denominator": "7" } },
+    " in Method 2, what is the final simplified factorised form?<br>"
+  ],
+  "options": ["(7k - 3)(k + 2)", "(k - 3)(7k + 2)", "(7k - 3)(7k + 2)", "(k - 3)(k + 2)"],
+  "answer": 0
+},
+  {
+    "questionNo": 15,
+    "question": ["Factorise completely:<br>12w² - 30w + 12.<br>"],
+    "options": ["(12w - 6)(w - 2)", "6(2w - 1)(w - 2)", "6(2w - 2)(w - 1)", "(2w - 1)(6w - 12)"],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": ["Factorise the expression by first taking out a common factor:<br>18x² + 33x - 6.<br>"],
+    "options": ["3(3x - 1)(2x + 2)", "3(6x - 1)(x + 2)", "3(6x + 1)(x - 2)", "(18x - 3)(x + 2)"],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": ["The expression 3y² + cy - 10 has (y - 2) as one of its factors. What is the value of the missing middle coefficient 'c'?<br>"],
+    "options": ["1", "-1", "5", "-5"],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": ["Factorise the multi-variable expression 2m² + 9mn + 10n².<br>"],
+    "options": ["(2m + 5n)(m + 2n)", "(2m + n)(m + 10n)", "(m + 5n)(2m + 2n)", "(2m - 5n)(m - 2n)"],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": ["The area of a rectangular courtyard is given by the expression 6y² + 11y - 10. If the length of the courtyard is represented by the binomial (3y - 2), which expression represents the width?<br>"],
+    "options": ["(2y - 5)", "(2y + 5)", "(3y + 5)", "(2y + 2)"],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": ["Factorise the quadratic trinomial:<br>10q² - 11q - 6.<br>"],
+    "options": ["(5q - 2)(2q + 3)", "(5q + 2)(2q - 3)", "(10q + 1)(q - 6)", "(2q + 2)(5q - 3)"],
+    "answer": 1
+  },
+  {
+    "questionNo": 21,
+    "question": ["Factorise the perfect square trinomial:<br>25k² - 30k + 9.<br>(______k - ______)²"],
+    "input": ["", ""],
+    "answer": ["5", "3"]
+  },
+  {
+    "questionNo": 22,
+    "question": ["Factorise completely:<br>12b² - 36b + 27.<br>______(2b - ______)²"],
+    "input": ["", ""],
+    "answer": ["3", "3"]
+  },
+  {
+    "questionNo": 23,
+    "question": ["Factorise the expression<br>18z² + 3z - 10.<br>(______z - ______)(6z + 5)"],
+    "input": ["", ""],
+    "answer": ["3", "2"]
+  },
+  {
+    "questionNo": 24,
+    "question": ["For what positive value of 'm' will the expression 9y² + my + 49 be a perfect square trinomial?<br>"],
+    "options": ["21", "42", "58", "147"],
+    "answer": 1
+  },
+  {
+    "questionNo": 25,
+    "question": ["When splitting the middle term 5m in the expression 3m² + 5m - 12, Student X writes \"3m² + 9m - 4m - 12\" while Student Y writes \"3m² - 4m + 9m - 12\". Which statement is true regarding their final factorisation?<br>"],
+    "options": ["Only Student X will get the correct answer.", "Only Student Y will get the correct answer.", "Both students will arrive at the exact same correct factorised form.", "The expression cannot be factorised."],
+    "answer": 2
+  },
+  {
+    "questionNo": 26,
+    "question": ["Which of the following expressions is a valid non-monic quadratic trinomial that can be factorised using rational numbers?<br>"],
+    "options": ["y² + 8y + 15", "3y² + 7y + 2", "4y² + 3y + 5", "5y³ + y² - 2y"],
+    "answer": 1
+  },
+  {
+    "questionNo": 27,
+    "question": ["A student uses the \"cross method\" to factorise 6k² - 7k - 20. They arrange the factors of 6k² vertically as '2k' and '3k'. They then test the factors of -20 by placing '-5' and '4' next to them.<br>2k ➔ -5<br>3k ➔ 4<br>What is the sum of the cross-products in this specific arrangement?<br>The sum is ______k."],
+    "input": [""],
+    "answer": ["-7"]
+  },
+  {
+    "questionNo": 28,
+    "question": ["In the cross method for factorising 8y² - 2y - 15, if a student incorrectly pairs factors (2y and 4y) with (-3 and 5) by multiplying opposite diagonals instead of straight across, what incorrect middle term sum will their cross-multiplication produce?<br>"],
+    "options": ["14y", "-2y", "22y", "10y"],
+    "answer": 0
+  }
+
+]
+
+
+    }
+  ]
+}
